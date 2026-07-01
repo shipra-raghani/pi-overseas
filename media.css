@@ -130,3 +130,28 @@
     flex-direction: row-reverse;
   }
 }
+@media screen and (max-width: 745px) {
+  .lists li:nth-last-child(3) .dropdown {
+    right: 0;
+  }
+  .left h1 {
+    font-size: 20px;
+  }
+  .left p {
+    font-size: 14px;
+  }
+}
+@media screen and (max-width: 645px) {
+  .lists li:nth-last-child(4) .dropdown {
+    right: 0;
+  }
+  .left h1 {
+    font-size: 18px;
+  }
+}
+@media screen and (max-width: 500px) {
+  .lists li:nth-last-child(4) .dropdown,
+  .lists li:nth-last-child(5) .dropdown {
+    right: 0;
+  }
+}
