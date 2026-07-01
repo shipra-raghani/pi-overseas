@@ -1,0 +1,132 @@
+@media screen and (max-width: 1380px) {
+  .header {
+    padding: 0% 9%;
+  }
+  .cover {
+    padding: 3.5% 9% 0.5% 9%;
+  }
+}
+@media screen and (max-width: 1200px) {
+  .header {
+    padding: 0% 6%;
+  }
+  .nav-bar ul li a {
+    font-size: 14px;
+  }
+  .cover {
+    padding: 3.5% 6% 0.5% 6%;
+  }
+  .bottom-nav ul {
+    flex-wrap: wrap;
+  }
+}
+
+@media screen and (max-width: 1280px) {
+  .header {
+    padding: 0% 3%;
+  }
+  .cover {
+    padding: 3.5% 3% 0.5% 3%;
+  }
+  .lists ul li a {
+    font-size: 11px;
+  }
+  .lists li:nth-last-child(2) .dropdown {
+    right: 0;
+  }
+  .lists ul li i::after {
+    border-right: 3px dotted;
+  }
+}
+@media screen and (max-width: 1050px) {
+  .header {
+    padding: 0% 1%;
+  }
+  .cover {
+    padding: 3.5% 4% 0.5% 1%;
+  }
+}
+
+@media screen and (max-width: 1000px) {
+  .header {
+    padding: 0% 1%;
+  }
+  .cover {
+    padding: 3.5% 1% 0.5% 1%;
+    /* gap: 20px; */
+  }
+}
+@media screen and (max-width: 910px) {
+  .cover {
+    gap: 20px;
+  }
+  .nav-bar ul li a {
+    font-size: 14px;
+  }
+  .nav-bar ul {
+    gap: 20px;
+  }
+  .apply-now {
+    padding: 7px 15px;
+  }
+  .number {
+    gap: 20px;
+  }
+  .nav {
+    gap: 30px;
+  }
+  .cover {
+    display: flex;
+    flex-direction: column;
+  }
+  .left {
+    width: 100%;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: center;
+    text-align: center;
+  }
+  .right {
+    width: 100%;
+  }
+  .left h1 {
+    text-align: center;
+    font-size: 25px;
+  }
+  .left p {
+    text-align: center;
+    font-size: 16px;
+  }
+  .left button {
+    padding: 12px 6px;
+  }
+  .lists ul {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 20px;
+  }
+}
+@media screen and (max-width: 802px) {
+  .lists ul li {
+    padding: 10px 0;
+  }
+  .lists ul {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 10px;
+  }
+  .lists ul li i::after {
+    padding-left: 5px;
+  }
+  .nav-bar ul {
+    display: none;
+  }
+  .nav-bar i {
+    display: block;
+  }
+  .nav {
+    display: flex;
+    flex-direction: row-reverse;
+  }
+}

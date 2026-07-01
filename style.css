@@ -1,0 +1,321 @@
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+  font-family: "Roboto", sans-serif;
+}
+ul {
+  list-style: none;
+}
+.header {
+  background-color: #031222;
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  padding: 0% 12%;
+}
+.logo img {
+  width: 150px;
+  height: 65px;
+}
+.nav {
+  display: flex;
+  gap: 50px;
+  align-items: center;
+}
+.nav-bar ul {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  list-style: none;
+  gap: 30px;
+}
+.nav-bar ul li a {
+  text-decoration: none;
+  font-weight: 600;
+  font-size: 16px;
+}
+.nav-bar i {
+  display: none;
+  color: #a7a7a7;
+}
+.all-navs {
+  color: #a7a7a7;
+}
+.number {
+  display: flex;
+  gap: 30px;
+  align-items: center;
+  justify-content: center;
+}
+.phone-logo {
+  color: var(--e-global-color-c277035, #f8781d);
+}
+.phone-logo i {
+  font-size: 24px;
+}
+.phone-number {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+}
+.phone-number h3 {
+  color: var(--e-global-color-c277035, #f8781d);
+  font-size: 24px;
+}
+.phone-number h6 {
+  color: #fff;
+  font-size: 16px;
+  font-weight: 400;
+}
+.apply-now {
+  background-image: linear-gradient(
+    40deg,
+    var(--e-global-color-c277035, #f8781d) 0%,
+    var(--e-global-color-903546d, #d4af37) 100%
+  );
+  padding: 9px 17px;
+  color: #000;
+  border-radius: 9px;
+}
+.lists {
+  padding: 0 20px;
+  background-color: hsl(211, 88%, 13%);
+}
+.lists > ul {
+  list-style: none;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  gap: 30px;
+  color: #dfdfdf;
+}
+.lists ul li {
+  padding: 20px 0;
+}
+.lists ul li a {
+  text-decoration: none;
+  font-size: 15px;
+  color: #fff;
+}
+.lists ul li i {
+  font-size: 12px;
+}
+.lists ul li:hover {
+  background: #0312226e;
+  border-radius: 8px;
+}
+.lists ul li i::after {
+  content: "";
+  align-self: center;
+  border-right: 3px dotted;
+  border-color: var(--e-nav-menu-divider-color, #575656);
+  padding-left: 15px;
+}
+.lists ul li:last-child i::after {
+  border-right: none;
+}
+.lists li {
+  position: relative;
+}
+
+.dropdown {
+  position: absolute;
+  display: flex;
+  flex-direction: column;
+  width: 250px;
+  opacity: 0;
+  visibility: hidden;
+  background-color: #031222;
+  top: 100%;
+  text-align: center;
+  border: 2px solid #04203e;
+}
+.dropdown li {
+  border-bottom: 1px solid #04203e;
+}
+
+.lists li:last-child:hover .dropdown {
+  right: 0;
+}
+.lists li:last-child .dropdown {
+  right: 0;
+}
+.lists li:hover .dropdown {
+  opacity: 1;
+  visibility: visible;
+}
+.section-3 {
+  background-image: linear-gradient(
+      to bottom,
+      /* rgba(3, 18, 34, 0.85) 0%,
+      rgba(3, 18, 34, 0.65) 40%, */
+        rgba(3, 18, 34, 0.9) 100%
+    ),
+    url("images/WhatsApp\ Image\ 2026-06-29\ at\ 12.03.21\ \(1\).jpeg");
+  background-size: cover;
+  background-position: center;
+}
+.cover {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  gap: 50px;
+  padding: 3.5% 12% 0.5% 12%;
+}
+.left {
+  width: calc(100% - 45%);
+  display: flex;
+  flex-direction: column;
+  gap: 30px;
+}
+
+.icon-list ul {
+  display: flex;
+  gap: 40px;
+}
+.icon-list ul li {
+  text-decoration: none;
+  list-style: none;
+  color: #fff;
+}
+.left h1 {
+  color: #fff;
+  font-family: "Poppins", Sans-serif;
+  font-size: 35px;
+  font-weight: 600;
+  line-height: 50px;
+  text-align: justify;
+}
+.head-block {
+  background-color: transparent;
+  font-family: "Roboto", Sans-serif;
+  font-weight: 500;
+  fill: var(--e-global-color-903546d, #d4af37);
+  color: var(--e-global-color-903546d, #d4af37);
+  background-image: linear-gradient(40deg, #ff87264a 0%, #041f3c91 100%);
+  padding: 8px;
+  width: calc(100% - 40%);
+}
+.left p {
+  text-align: justify;
+  font-family: "Roboto", Sans-serif;
+  font-size: 18px;
+  font-weight: 400;
+  color: #d6d5d5;
+}
+.left button {
+  width: calc(100% - 60%);
+  background-color: transparent;
+  font-family: "Roboto", Sans-serif;
+  font-size: 18px;
+  font-weight: 600;
+  fill: var(--e-global-color-12dad20, #031222);
+  color: var(--e-global-color-12dad20, #031222);
+  background-image: linear-gradient(
+    40deg,
+    var(--e-global-color-c277035, #ff8726) 0%,
+    var(--e-global-color-903546d, #d4af37) 100%
+  );
+  padding: 14px 10px;
+  border-radius: 7px;
+}
+.icon-list ul li {
+  display: flex;
+  flex-direction: row;
+  gap: 10px;
+}
+
+.right {
+  background-color: #0d1b2ed4;
+  border: 1px solid #646464;
+  border-radius: 9px;
+  padding: 26px;
+  display: flex;
+  flex-direction: column;
+  gap: 20px;
+  width: calc(100% - 60%);
+  animation: form 1.5s;
+}
+form {
+  display: flex;
+  flex-direction: column;
+  gap: 10px;
+}
+.right h2 {
+  font-size: 22px;
+  color: #ffffff;
+}
+.right p {
+  color: #ccc7c7;
+  font-size: 16px;
+}
+form input {
+  padding: 14px 16px;
+  background-color: #f4faffa6;
+  border-radius: 8px;
+  font-size: 16px;
+  border: 1px solid #5252522e;
+  color: #000;
+}
+#message {
+  height: 100px;
+  padding: 14px 16px;
+  background-color: #f4faffa6;
+  border-radius: 8px;
+  font-size: 16px;
+  border: 1px solid #5252522e;
+  color: #000;
+  padding-top: 6px;
+}
+form button {
+  background-color: #d4af37;
+  color: #031222;
+  font-size: 15px;
+  padding: 12px 24px;
+  width: calc(100% - 70%);
+  border-radius: 7px;
+  font-weight: 500;
+}
+form input::placeholder,
+#message::placeholder {
+  color: #031222;
+}
+.bottom-nav {
+  background-color: #041f3c;
+  padding: 10px;
+}
+.bottom-nav ul {
+  display: flex;
+  list-style: none;
+  justify-content: center;
+  align-items: center;
+  gap: 10px;
+}
+.bottom-nav ul li {
+  background: rgb(255 255 255 / 7%);
+  padding: 5px 8px;
+  border-radius: 6px;
+}
+.bottom-nav ul li i {
+  color: green;
+}
+.bottom-nav ul li {
+  color: #ffe1c8;
+}
+/* .all-navs::after {
+  content: "";
+  align-self: center;
+  border-right: 2px dotted;
+  border-color: var(--e-nav-menu-divider-color, #575656);
+  padding-left: 15px;
+} */
+@keyframes form {
+  from {
+    transform: scale(0);
+  }
+  to {
+    transform: scale(1);
+  }
+}
