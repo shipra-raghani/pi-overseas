@@ -35,7 +35,8 @@ ul {
   font-weight: 600;
   font-size: 16px;
 }
-.nav-bar i {
+.nav-bar i,
+.lists i {
   display: none;
   color: #a7a7a7;
 }

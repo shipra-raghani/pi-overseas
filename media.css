@@ -81,8 +81,6 @@
   }
   .left {
     width: 100%;
-    display: flex;
-    flex-direction: column;
     align-items: center;
     justify-content: center;
     text-align: center;
@@ -92,7 +90,8 @@
   }
   .left h1 {
     text-align: center;
-    font-size: 25px;
+    font-size: 35px;
+    line-height: 1.25;
   }
   .left p {
     text-align: center;
@@ -101,21 +100,32 @@
   .left button {
     padding: 12px 6px;
   }
+  .lists {
+    padding-top: 20px;
+    padding-bottom: 20px;
+    text-align: right;
+  }
   .lists ul {
+    display: none;
+  }
+  .lists i {
+    display: inline-flex;
+  }
+  /* .lists ul {
     display: flex;
     flex-wrap: wrap;
     gap: 20px;
-  }
+  } */
 }
 @media screen and (max-width: 802px) {
   .lists ul li {
     padding: 10px 0;
   }
-  .lists ul {
+  /* .lists ul {
     display: flex;
     flex-wrap: wrap;
     gap: 10px;
-  }
+  } */
   .lists ul li i::after {
     padding-left: 5px;
   }
